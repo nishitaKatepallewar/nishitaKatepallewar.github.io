@@ -1,0 +1,34 @@
+# Vexa
+
+> Vexa is a free Blender add-on that runs 34+ automated quality-control checks on 3D game assets (topology, UVs, textures, transforms and naming) and applies the safe fixes in one click. No account needed.
+
+- Website: https://getvexa.me/
+- Download (free): https://getvexa.me/vexa.zip
+- Contact: hello@getvexa.me
+- Requires: Blender 4.0 or newer (Windows, macOS, Linux)
+- Location in Blender: 3D Viewport > Sidebar (N) > Vexa tab
+- Current free version: 0.6.1
+
+## Who it is for
+
+3D artists, technical artists and asset sellers who make game-ready assets in Blender and export them to Unity, Unreal Engine, Godot or Roblox, or sell them on stores such as the Unity Asset Store and Fab.
+
+## What it checks (free version)
+
+- Topology: n-gons, non-planar faces, intersecting meshes. Most are fixable in one click.
+- UVs: missing UV maps, broken lightmap UVs.
+- Textures: missing images, wrong colour spaces.
+- Transforms: unapplied scale, mirrored objects (negative scale), off-centre pivots.
+- Naming: default names (e.g. "Cube.001"), bad characters, missing prefixes such as SM_.
+- Every result can be saved as a JSON report.
+
+## How to use it
+
+1. In Blender, go to Edit > Preferences > Add-ons, choose Install (Install from Disk in Blender 4.2+) and pick vexa.zip. Don't unzip it.
+2. Select your meshes and open the Vexa tab in the sidebar (press N).
+3. Pick a target and click Check Assets.
+4. Apply the safe fixes in one click, then export.
+
+## Vexa Pro (waitlist)
+
+Paid version, not yet released. Adds marketplace presets for the Unity Asset Store, Fab, Unreal and Roblox (checking against each store's own rules), texel density checks, collision mesh checks, and batch reports for whole folders from Blender or the command line. Join the waitlist at https://getvexa.me/#waitlist
