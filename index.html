@@ -581,6 +581,33 @@
     }
     .feat-foot span { color: var(--accent); margin-right: 8px; }
 
+    /* FAQ */
+    .faq-list { border-bottom: 1px solid var(--border); }
+    .faq-item { border-top: 1px solid var(--border); }
+    .faq-item summary {
+      list-style: none; cursor: pointer;
+      display: flex; justify-content: space-between; align-items: baseline; gap: 24px;
+      padding: 28px 0;
+      font-size: clamp(17px, 1.5vw, 22px); font-weight: 700; letter-spacing: 0.02em;
+      color: var(--text);
+      transition: color 0.2s ease;
+    }
+    .faq-item summary::-webkit-details-marker { display: none; }
+    .faq-item summary::after {
+      content: '+'; font-family: var(--mono); font-weight: 400;
+      color: var(--accent); font-size: 1.2em; line-height: 1;
+      transition: transform 0.3s ease;
+    }
+    .faq-item[open] summary::after { transform: rotate(45deg); }
+    .faq-item summary:hover { color: var(--accent); }
+    .faq-item summary:focus-visible { outline: 1px solid var(--accent); outline-offset: 4px; }
+    .faq-item p {
+      font-family: var(--mono); font-size: clamp(15px, 1.25vw, 17px); line-height: 1.7;
+      color: var(--text-muted); max-width: 820px;
+      padding: 0 0 28px;
+    }
+    .faq-item p a { color: var(--accent); }
+
     /* HOW IT WORKS */
     .how-section {
       position: relative; z-index: 1;
@@ -1187,6 +1214,7 @@
   <a href="#how" class="mobile-link">How it works</a>
   <a href="#demo" class="mobile-link">Demo</a>
   <a href="#waitlist" class="mobile-link">Vexa Pro</a>
+  <a href="#faq" class="mobile-link">FAQ</a>
   <a href="/vexa.zip" class="mobile-cta" download data-track="download">Download free version</a>
 </div>
 
@@ -1198,6 +1226,7 @@
     <li><a href="#how">How it works</a></li>
     <li><a href="#demo">Demo</a></li>
     <li><a href="#waitlist">Vexa Pro</a></li>
+    <li><a href="#faq">FAQ</a></li>
   </ul>
   <a href="/vexa.zip" class="nav-cta is-hidden" download data-track="download">Get free version</a>
   <button class="nav-hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
@@ -1396,6 +1425,49 @@
 
 <hr class="section-divider draw">
 
+<!-- FAQ (keep in sync with the FAQPage JSON-LD in <head>) -->
+<section class="features-section faq-section" id="faq">
+  <div class="section-header draw">
+    <div>
+      <div class="section-tag reveal">FAQ</div>
+      <h2 class="section-title split">Common<br>questions.</h2>
+    </div>
+  </div>
+
+  <div class="faq-list">
+    <details class="faq-item reveal">
+      <summary>Is Vexa free?</summary>
+      <p>Yes. The Vexa Blender add-on is free and needs no account. Vexa Pro, a paid version with marketplace presets and batch reports, is coming later and has a <a href="#waitlist">waitlist</a>.</p>
+    </details>
+    <details class="faq-item reveal">
+      <summary>Which Blender versions does Vexa support?</summary>
+      <p>Vexa works with Blender 4.0 and newer on Windows, macOS and Linux.</p>
+    </details>
+    <details class="faq-item reveal">
+      <summary>How do I install Vexa in Blender?</summary>
+      <p>Download <a href="/vexa.zip" download data-track="download">vexa.zip</a>, then in Blender go to Edit &gt; Preferences &gt; Add-ons and choose Install (Install from Disk in Blender 4.2 and newer) and pick the zip. Don't unzip it first. The Vexa tab then appears in the 3D Viewport sidebar (press N).</p>
+    </details>
+    <details class="faq-item reveal">
+      <summary>What does Vexa check on a game asset?</summary>
+      <p>Vexa runs 34+ checks in five categories: topology (n-gons, non-planar faces, intersecting meshes), UVs (missing UV maps, broken lightmap UVs), textures (missing images, wrong colour spaces), transforms (unapplied scale, mirrored objects, off-centre pivots) and naming (default names, bad characters, missing prefixes like SM_). Results can be saved as a JSON report.</p>
+    </details>
+    <details class="faq-item reveal">
+      <summary>Does Vexa change my mesh automatically?</summary>
+      <p>No. Vexa reports problems first. Fixes are only applied when you click them, and only for issues that are safe to fix automatically.</p>
+    </details>
+    <details class="faq-item reveal">
+      <summary>Does Vexa work for Unity, Unreal Engine, Godot and Roblox?</summary>
+      <p>Yes. Vexa catches the problems that commonly break assets on export to game engines. Vexa Pro will add presets that check against the specific rules of the Unity Asset Store, Fab, Unreal and Roblox.</p>
+    </details>
+    <details class="faq-item reveal">
+      <summary>What is the difference between Vexa and Vexa Pro?</summary>
+      <p>The free version covers the core topology, UV, texture, transform and naming checks with one-click fixes. Vexa Pro adds marketplace presets for the Unity Asset Store, Fab, Unreal and Roblox, texel density checks, collision mesh checks, and batch reports for whole folders from Blender or the command line.</p>
+    </details>
+  </div>
+</section>
+
+<hr class="section-divider draw">
+
 <!-- CTA -->
 <section class="cta-section" id="cta">
   <div class="cta-box">
@@ -1413,6 +1485,7 @@
 <footer>
   <div class="footer-logo">Vex<span>A</span></div>
   <ul class="footer-links">
+    <li><a href="#faq">FAQ</a></li>
     <li><a href="https://docs.google.com/forms/d/e/1FAIpQLSeZzEDiPgHX3QlN-Vdr50NqP626nCnzir3ng-SrfHYhyxX3iw/viewform" target="_blank" rel="noopener">Report a bug</a></li>
     <li><a href="mailto:hello@getvexa.me" class="copy-email" data-email="hello@getvexa.me" title="Click to copy">hello@getvexa.me</a></li>
   </ul>
