@@ -69,6 +69,47 @@
         "screenshot": "https://getvexa.me/og-image.jpg",
         "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
         "publisher": { "@id": "https://getvexa.me/#org" }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://getvexa.me/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Is Vexa free?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Yes. The Vexa Blender add-on is free and needs no account. Vexa Pro, a paid version with marketplace presets and batch reports, is coming later and has a waitlist." }
+          },
+          {
+            "@type": "Question",
+            "name": "Which Blender versions does Vexa support?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Vexa works with Blender 4.0 and newer on Windows, macOS and Linux." }
+          },
+          {
+            "@type": "Question",
+            "name": "How do I install Vexa in Blender?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Download vexa.zip, then in Blender go to Edit > Preferences > Add-ons and choose Install (Install from Disk in Blender 4.2 and newer) and pick the zip. Don't unzip it first. The Vexa tab then appears in the 3D Viewport sidebar (press N)." }
+          },
+          {
+            "@type": "Question",
+            "name": "What does Vexa check on a game asset?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Vexa runs 34+ checks in five categories: topology (n-gons, non-planar faces, intersecting meshes), UVs (missing UV maps, broken lightmap UVs), textures (missing images, wrong colour spaces), transforms (unapplied scale, mirrored objects, off-centre pivots) and naming (default names, bad characters, missing prefixes like SM_). Results can be saved as a JSON report." }
+          },
+          {
+            "@type": "Question",
+            "name": "Does Vexa change my mesh automatically?",
+            "acceptedAnswer": { "@type": "Answer", "text": "No. Vexa reports problems first. Fixes are only applied when you click them, and only for issues that are safe to fix automatically." }
+          },
+          {
+            "@type": "Question",
+            "name": "Does Vexa work for Unity, Unreal Engine, Godot and Roblox?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Yes. Vexa catches the problems that commonly break assets on export to game engines. Vexa Pro will add presets that check against the specific rules of the Unity Asset Store, Fab, Unreal and Roblox." }
+          },
+          {
+            "@type": "Question",
+            "name": "What is the difference between Vexa and Vexa Pro?",
+            "acceptedAnswer": { "@type": "Answer", "text": "The free version covers the core topology, UV, texture, transform and naming checks with one-click fixes. Vexa Pro adds marketplace presets for the Unity Asset Store, Fab, Unreal and Roblox, texel density checks, collision mesh checks, and batch reports for whole folders from Blender or the command line." }
+          }
+        ]
       }
     ]
   }
