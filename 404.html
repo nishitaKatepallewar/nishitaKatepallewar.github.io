@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex">
+  <title>Page not found · Vexa</title>
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+  <link rel="icon" type="image/x-icon" href="/favicon.ico">
+  <meta name="theme-color" content="#181b1e">
+  <style>
+    :root {
+      --bg: #181b1e;
+      --text: #e8edf2;
+      --text-muted: rgba(232,237,242,0.72);
+      --accent: #ea7600;
+      --border-hi: rgba(255,255,255,0.12);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      min-height: 100vh;
+      display: flex; flex-direction: column; justify-content: center;
+      padding: 48px;
+      background: var(--bg); color: var(--text);
+      font-family: ui-monospace, 'DM Mono', SFMono-Regular, Menlo, Consolas, monospace;
+    }
+    .logo { font-family: system-ui, sans-serif; font-weight: 700; letter-spacing: 0.15em; margin-bottom: 48px; }
+    .logo span { color: var(--accent); }
+    .code { color: var(--accent); letter-spacing: 0.2em; margin-bottom: 16px; }
+    h1 {
+      font-family: system-ui, sans-serif; font-weight: 800;
+      font-size: clamp(40px, 7vw, 96px); line-height: 0.95;
+      letter-spacing: -0.03em; text-transform: uppercase;
+      margin-bottom: 24px;
+    }
+    p { color: var(--text-muted); font-size: 17px; line-height: 1.7; max-width: 560px; margin-bottom: 40px; }
+    .actions { display: flex; gap: 16px; flex-wrap: wrap; }
+    a.btn {
+      font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; text-decoration: none;
+      padding: 16px 28px; border: 1px solid var(--border-hi); color: var(--text);
+    }
+    a.btn.primary { background: var(--accent); border-color: var(--accent); color: #111; }
+    a.btn:hover { border-color: var(--accent); }
+    @media (max-width: 600px) { body { padding: 24px; } }
+  </style>
+</head>
+<body>
+  <div class="logo">VEX<span>A</span></div>
+  <div class="code">404</div>
+  <h1>Page not<br>found.</h1>
+  <p>This page doesn't exist. Vexa is a free Blender add-on that checks your 3D game assets before export.</p>
+  <div class="actions">
+    <a class="btn primary" href="/">Go to homepage</a>
+    <a class="btn" href="/vexa.zip" download>Download free version</a>
+  </div>
+</body>
+</html>
